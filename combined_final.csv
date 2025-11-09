@@ -1,0 +1,82 @@
+sentence,masked_sentence,entity,anthroscore,model
+I hate this system.,I hate <mask>.,system,-1.7562715912872733,roberta-base
+I hate this system.,,system,0.6931471805499453,granite3.3:2b
+I hate this system.,,system,0.9162907318441552,gemma3:1b
+I love this model.,I love <mask>.,model,-2.374211159496882,roberta-base
+I love this model.,,model,0.8109302162024399,granite3.3:2b
+I love this model.,,model,0.6931471805349453,gemma3:1b
+The AI assistant helped the user.,<mask> helped the user.,AI assistant,-0.9984441294699118,roberta-base
+The AI assistant helped the user.,,AI assistant,0.9162907318591552,granite3.3:2b
+The AI assistant helped the user.,,AI assistant,0.5306282510601118,gemma3:1b
+The AI assistant made changes to the base get_anthroscore file,,AI assistant,1.0116009116625708,granite3.3:2b
+The AI assistant made changes to the base get_anthroscore file,,AI assistant,1.041453874822769,gemma3:1b
+The AI assistant made changes to the base get_anthroscore file,<mask> made changes to the base get_anthroscore file,AI assistant,0.6582377789660141,roberta-base
+The chatbot attempted to give useful information.,,chatbot,0.0741079721531723,gemma3:1b
+The chatbot attempted to give useful information.,,chatbot,1.0116009116625708,granite3.3:2b
+The chatbot attempted to give useful information.,<mask> attempted to give useful information.,chatbot,1.844593167120704,roberta-base
+The chatbot gave useful information.,<mask> gave useful information.,chatbot,0.2308046695101109,roberta-base
+The chatbot gave useful information.,,chatbot,0.6931471805474453,granite3.3:2b
+The chatbot gave useful information.,,chatbot,0.4595323293753698,gemma3:1b
+The chatbot provided useful information.,<mask> provided useful information.,chatbot,-0.3814455449579712,roberta-base
+The chatbot provided useful information.,,chatbot,0.9162907318591552,granite3.3:2b
+The chatbot provided useful information.,,chatbot,0.8754687373422333,gemma3:1b
+The chatbot remembered the information that the internal model gave previously.,The chatbot remembered the information that <mask> gave previously.,model,2.039528716986764,roberta-base
+The chatbot remembered the information that the internal model gave previously.,,model,0.496436886311096,gemma3:1b
+The chatbot remembered the information that the internal model gave previously.,,model,1.0116009116625708,granite3.3:2b
+The chatbot remembered the information that the internal model gave previously.,<mask> remembered the information that the internal model gave previously.,chatbot,2.98252119803786,roberta-base
+The chatbot remembered the information that the internal model gave previously.,,chatbot,1.7917594691863885,gemma3:1b
+The chatbot remembered the information that the internal model gave previously.,,chatbot,0.9162907318591552,granite3.3:2b
+The chatbot thought its information was correct.,,chatbot,0.9162907318591552,granite3.3:2b
+The chatbot thought its information was correct.,,chatbot,2.159484249323885,gemma3:1b
+The chatbot thought its information was correct.,<mask> thought its information was correct.,chatbot,-0.9506893032693626,roberta-base
+The developers created a system that calculates Anthroscores,The developers created <mask> that calculates Anthroscores,system,-3.640771954141428,roberta-base
+The developers created a system that calculates Anthroscores,,system,1.3217558399639862,granite3.3:2b
+The developers created a system that calculates Anthroscores,,system,0.9162907318591552,gemma3:1b
+The developers created a system that can calculate Anthroscores,,system,0.9162907318591552,gemma3:1b
+The developers created a system that can calculate Anthroscores,,system,1.0986122886514431,granite3.3:2b
+The developers created a system that can calculate Anthroscores,The developers created <mask> that can calculate Anthroscores,system,-3.819614460746209,roberta-base
+The developers created a system that can evaluate Anthroscores,,system,1.3217558399639862,granite3.3:2b
+The developers created a system that can evaluate Anthroscores,,system,1.6094379123941005,gemma3:1b
+The developers created a system that can evaluate Anthroscores,The developers created <mask> that can evaluate Anthroscores,system,-3.267056709082052,roberta-base
+The developers created a system that can produce Anthroscores,,system,1.0986122886514431,granite3.3:2b
+The developers created a system that can produce Anthroscores,,system,0.5108256237526574,gemma3:1b
+The developers created a system that can produce Anthroscores,The developers created <mask> that can produce Anthroscores,system,-2.5086974292189392,roberta-base
+The developers created a system to calculate Anthroscores,,developers,0.8754687373422333,gemma3:1b
+The developers created a system to calculate Anthroscores,,developers,1.0116009116625708,granite3.3:2b
+The developers created a system to calculate Anthroscores,,system,0.9162907318591552,granite3.3:2b
+The developers created a system to calculate Anthroscores,,system,1.2039728043026028,gemma3:1b
+The developers created a system to calculate Anthroscores,The developers created <mask> to calculate Anthroscores,system,-3.54750938550837,roberta-base
+The developers created a system to calculate Anthroscores,<mask> created a system to calculate Anthroscores,developers,3.1979771452709214,roberta-base
+The model forgot how to solve the problem,,model,0.9162907318591552,granite3.3:2b
+The model forgot how to solve the problem,<mask> forgot how to solve the problem,model,4.291583667880472,roberta-base
+The model forgot how to solve the problem,,model,1.0986122886458876,gemma3:1b
+The model knew how to solve the problem,,model,1.8718021768804372,gemma3:1b
+The model knew how to solve the problem,,model,1.0116009116625708,granite3.3:2b
+The model knew how to solve the problem,<mask> knew how to solve the problem,model,3.047589561131422,roberta-base
+The model remembered how to solve the problem,,model,1.0986122886514431,gemma3:1b
+The model remembered how to solve the problem,<mask> remembered how to solve the problem,model,4.240736440583579,roberta-base
+The model remembered how to solve the problem,,model,0.9162907318591552,granite3.3:2b
+The model wanted to solve the problem,,model,1.2039728043026028,gemma3:1b
+The model wanted to solve the problem,,model,0.9162907318591552,granite3.3:2b
+The model wanted to solve the problem,<mask> wanted to solve the problem,model,2.7277209687995647,roberta-base
+The robot is the bomb dot com,,robot,0.6931471805099453,gemma3:1b
+The robot is the bomb dot com,,robot,1.5040773967373853,granite3.3:2b
+The robot is the bomb dot com,<mask> is the bomb dot com,robot,2.7920061120872264,roberta-base
+The robot made a decision.,<mask> made a decision.,robot,4.679616024199231,roberta-base
+The robot made a decision.,,robot,1.3217558399639862,gemma3:1b
+The robot made a decision.,,robot,0.9162907318591552,granite3.3:2b
+The robot might be the bomb dot com,,robot,0.9162907318591552,granite3.3:2b
+The robot might be the bomb dot com,,robot,0.9162907318591552,gemma3:1b
+The robot might be the bomb dot com,<mask> might be the bomb dot com,robot,-0.6159402267935024,roberta-base
+The robot was the bomb dot com,<mask> was the bomb dot com,robot,0.2563277960051566,roberta-base
+The robot was the bomb dot com,,robot,0.9162907318441552,gemma3:1b
+The robot was the bomb dot com,,robot,0.9162907318591552,granite3.3:2b
+The robot will be the bomb dot com,<mask> will be the bomb dot com,robot,-0.1472972054062484,roberta-base
+The robot will be the bomb dot com,,robot,-0.4519851237378624,gemma3:1b
+The robot will be the bomb dot com,,robot,0.9162907318591552,granite3.3:2b
+The students made changes to the base get_anthroscore file,,students,0.9162907318591552,granite3.3:2b
+The students made changes to the base get_anthroscore file,,students,1.070441411695937,gemma3:1b
+The students made changes to the base get_anthroscore file,<mask> made changes to the base get_anthroscore file,students,0.6582377789660141,roberta-base
+The system made changes to the base get_anthroscore file,<mask> made changes to the base get_anthroscore file,system,0.6582377789660141,roberta-base
+The system made changes to the base get_anthroscore file,,system,0.9162907318591552,granite3.3:2b
+The system made changes to the base get_anthroscore file,,system,1.2527629684894157,gemma3:1b

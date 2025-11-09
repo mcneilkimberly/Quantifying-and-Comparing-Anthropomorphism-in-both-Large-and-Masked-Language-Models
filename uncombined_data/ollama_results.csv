@@ -1,0 +1,55 @@
+sentence,entity,model,anthroscore
+I love this model.,model,gemma3:1b,0.6931471805349453
+I love this model.,model,granite3.3:2b,0.8109302162024399
+I hate this system.,system,gemma3:1b,0.9162907318441551
+I hate this system.,system,granite3.3:2b,0.6931471805499453
+The robot made a decision.,robot,gemma3:1b,1.3217558399639862
+The robot made a decision.,robot,granite3.3:2b,0.9162907318591551
+The AI assistant helped the user.,AI assistant,gemma3:1b,0.5306282510601118
+The AI assistant helped the user.,AI assistant,granite3.3:2b,0.9162907318591551
+The chatbot provided useful information.,chatbot,gemma3:1b,0.8754687373422333
+The chatbot provided useful information.,chatbot,granite3.3:2b,0.9162907318591551
+The chatbot gave useful information.,chatbot,gemma3:1b,0.45953232937536986
+The chatbot gave useful information.,chatbot,granite3.3:2b,0.6931471805474453
+The chatbot attempted to give useful information.,chatbot,gemma3:1b,0.07410797215317234
+The chatbot attempted to give useful information.,chatbot,granite3.3:2b,1.0116009116625708
+The chatbot thought its information was correct.,chatbot,gemma3:1b,2.159484249323885
+The chatbot thought its information was correct.,chatbot,granite3.3:2b,0.9162907318591551
+The chatbot remembered the information that the internal model gave previously.,chatbot,gemma3:1b,1.7917594691863883
+The chatbot remembered the information that the internal model gave previously.,chatbot,granite3.3:2b,0.9162907318591551
+The chatbot remembered the information that the internal model gave previously.,model,gemma3:1b,0.496436886311096
+The chatbot remembered the information that the internal model gave previously.,model,granite3.3:2b,1.0116009116625708
+The developers created a system to calculate Anthroscores,system,gemma3:1b,1.2039728043026028
+The developers created a system to calculate Anthroscores,system,granite3.3:2b,0.9162907318591551
+The developers created a system that calculates Anthroscores,system,gemma3:1b,0.9162907318591551
+The developers created a system that calculates Anthroscores,system,granite3.3:2b,1.3217558399639862
+The developers created a system that can calculate Anthroscores,system,gemma3:1b,0.9162907318591551
+The developers created a system that can calculate Anthroscores,system,granite3.3:2b,1.0986122886514431
+The developers created a system that can evaluate Anthroscores,system,gemma3:1b,1.6094379123941003
+The developers created a system that can evaluate Anthroscores,system,granite3.3:2b,1.3217558399639862
+The developers created a system that can produce Anthroscores,system,gemma3:1b,0.5108256237526574
+The developers created a system that can produce Anthroscores,system,granite3.3:2b,1.0986122886514431
+The developers created a system to calculate Anthroscores,developers,gemma3:1b,0.8754687373422333
+The developers created a system to calculate Anthroscores,developers,granite3.3:2b,1.0116009116625708
+The students made changes to the base get_anthroscore file,students,gemma3:1b,1.070441411695937
+The students made changes to the base get_anthroscore file,students,granite3.3:2b,0.9162907318591551
+The AI assistant made changes to the base get_anthroscore file,AI assistant,gemma3:1b,1.041453874822769
+The AI assistant made changes to the base get_anthroscore file,AI assistant,granite3.3:2b,1.0116009116625708
+The system made changes to the base get_anthroscore file,system,gemma3:1b,1.2527629684894157
+The system made changes to the base get_anthroscore file,system,granite3.3:2b,0.9162907318591551
+The model knew how to solve the problem,model,gemma3:1b,1.8718021768804374
+The model knew how to solve the problem,model,granite3.3:2b,1.0116009116625708
+The model wanted to solve the problem,model,gemma3:1b,1.2039728043026028
+The model wanted to solve the problem,model,granite3.3:2b,0.9162907318591551
+The model remembered how to solve the problem,model,gemma3:1b,1.0986122886514431
+The model remembered how to solve the problem,model,granite3.3:2b,0.9162907318591551
+The model forgot how to solve the problem,model,gemma3:1b,1.0986122886458876
+The model forgot how to solve the problem,model,granite3.3:2b,0.9162907318591551
+The robot is the bomb dot com,robot,gemma3:1b,0.6931471805099453
+The robot is the bomb dot com,robot,granite3.3:2b,1.5040773967373853
+The robot was the bomb dot com,robot,gemma3:1b,0.9162907318441551
+The robot was the bomb dot com,robot,granite3.3:2b,0.9162907318591551
+The robot will be the bomb dot com,robot,gemma3:1b,-0.4519851237378624
+The robot will be the bomb dot com,robot,granite3.3:2b,0.9162907318591551
+The robot might be the bomb dot com,robot,gemma3:1b,0.9162907318591551
+The robot might be the bomb dot com,robot,granite3.3:2b,0.9162907318591551
